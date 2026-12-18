@@ -1,0 +1,1583 @@
+{
+  "summary": {
+    "timestamp": "2026-12-18T06:44:58",
+    "important_count": 0,
+    "matched_count": 14,
+    "sector_count": 12,
+    "mood": {
+      "label": "谨慎",
+      "score": 35.3,
+      "class": "cautious"
+    },
+    "top_stock": "科大讯飞",
+    "top_action": "强关注",
+    "version": "v5",
+    "scan_interval": "1分钟"
+  },
+  "important_news": [],
+  "scored_news": [
+    {
+      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
+      "url": "https://topic.eastmoney.com/detail/hsbjysjqnzq.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "沪深北交易所加强逆周期调节积极推动中长期资金入市",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 43.1,
+      "level": "普通",
+      "event": "政策/流动性",
+      "matched_keywords": [
+        "长期资金入市"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "证券",
+        "银行",
+        "保险",
+        "央企改革"
+      ],
+      "stocks": [
+        "东方财富",
+        "中信证券",
+        "华泰证券",
+        "招商银行",
+        "中国平安"
+      ],
+      "duration": "1-4周",
+      "risk": "medium"
+    },
+    {
+      "title": "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+      "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "全球市场纳指涨超4费城半导体指数涨逾8英伟达涨超11",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 42.3,
+      "level": "普通",
+      "event": "半导体/国产替代",
+      "matched_keywords": [
+        "半导体"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "半导体",
+        "芯片设备",
+        "先进封装",
+        "信创"
+      ],
+      "stocks": [
+        "中芯国际",
+        "北方华创",
+        "中微公司",
+        "寒武纪",
+        "海光信息"
+      ],
+      "duration": "3-15天",
+      "risk": "medium"
+    },
+    {
+      "title": "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepnwu0754197.shtml",
+      "source": "新浪财经",
+      "source_weight": 0.95,
+      "published_at": "1797570462",
+      "fingerprint": "Anthropic内部正探讨AI聊天机器人是否应享有权利",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 37.4,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "AI",
+        "机器人"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "三星新增3座泰勒先进晶圆厂",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepten6034367.shtml",
+      "source": "新浪财经",
+      "source_weight": 0.95,
+      "published_at": "1797575322",
+      "fingerprint": "三星新增3座泰勒先进晶圆厂",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 36.3,
+      "level": "普通",
+      "event": "半导体/国产替代",
+      "matched_keywords": [
+        "晶圆"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "半导体",
+        "芯片设备",
+        "先进封装",
+        "信创"
+      ],
+      "stocks": [
+        "中芯国际",
+        "北方华创",
+        "中微公司",
+        "寒武纪",
+        "海光信息"
+      ],
+      "duration": "3-15天",
+      "risk": "medium"
+    },
+    {
+      "title": "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeptes0664837.shtml",
+      "source": "新浪财经",
+      "source_weight": 0.95,
+      "published_at": "1797574166",
+      "fingerprint": "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 36.1,
+      "level": "普通",
+      "event": "半导体/国产替代",
+      "matched_keywords": [
+        "芯片"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "半导体",
+        "芯片设备",
+        "先进封装",
+        "信创"
+      ],
+      "stocks": [
+        "中芯国际",
+        "北方华创",
+        "中微公司",
+        "寒武纪",
+        "海光信息"
+      ],
+      "duration": "3-15天",
+      "risk": "medium"
+    },
+    {
+      "title": "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+      "url": "https://finance.eastmoney.com/a/202612173958084292.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "今夜全线拉升大空头重大转向AI交易再度活跃",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 35.9,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "AI"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+      "url": "https://topic.eastmoney.com/detail/rxjqrcybzzn.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "九部门印发国家人形机器人产业标准体系建设指南2026版",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 35.9,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "机器人"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "机器人利好来了！刚刚直线涨停！超385万手封单！九部门最新发布",
+      "url": "https://finance.eastmoney.com/a/202612183958857091.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "机器人利好来了刚刚直线涨停超385万手封单九部门最新发布",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 34.3,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "机器人"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "AI存储持续火热！美光财季业绩超预期",
+      "url": "https://topic.eastmoney.com/detail/mgcjyjcyq.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "AI存储持续火热美光财季业绩超预期",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 31.1,
+      "level": "普通",
+      "event": "半导体/国产替代",
+      "matched_keywords": [
+        "存储"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "半导体",
+        "芯片设备",
+        "先进封装",
+        "信创"
+      ],
+      "stocks": [
+        "中芯国际",
+        "北方华创",
+        "中微公司",
+        "寒武纪",
+        "海光信息"
+      ],
+      "duration": "3-15天",
+      "risk": "medium"
+    },
+    {
+      "title": "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepnwu0752820.shtml",
+      "source": "新浪财经",
+      "source_weight": 0.95,
+      "published_at": "1797570342",
+      "fingerprint": "摩根大通力争明年7月采用后量子加密技术应对AI威胁",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 30.7,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "AI"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "算力用电“吃掉”8.5个三峡大坝？电力股迎价值重估",
+      "url": "https://finance.eastmoney.com/a/202612173958032045.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "算力用电吃掉85个三峡大坝电力股迎价值重估",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 30.3,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "算力"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "主观投资在AI时代还有没有优势？｜对话希瓦资产倪想",
+      "url": "https://finance.eastmoney.com/a/202609173877529913.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "主观投资在AI时代还有没有优势对话希瓦资产倪想",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 30.3,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "AI"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "每经热评 | 劲牌借AI缩工时还涨薪，企业与员工可持续的共生更珍贵",
+      "url": "https://finance.eastmoney.com/a/202612183958894444.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "每经热评劲牌借AI缩工时还涨薪企业与员工可持续的共生更珍贵",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 30.3,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "AI"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    },
+    {
+      "title": "邢自强：2027年中国经济仍需磨底，AI竞争下半场中国场景优势明显",
+      "url": "https://finance.eastmoney.com/a/202612183958913284.html",
+      "source": "东方财富",
+      "source_weight": 1.05,
+      "published_at": "",
+      "fingerprint": "邢自强2027年中国经济仍需磨底AI竞争下半场中国场景优势明显",
+      "scan_time": "2026-12-18T06:44:58",
+      "score": 30.3,
+      "level": "普通",
+      "event": "AI/算力",
+      "matched_keywords": [
+        "AI"
+      ],
+      "negative_keywords": [],
+      "sectors": [
+        "AI应用",
+        "算力",
+        "传媒游戏",
+        "机器人"
+      ],
+      "stocks": [
+        "科大讯飞",
+        "中科曙光",
+        "浪潮信息",
+        "金山办公",
+        "拓尔思"
+      ],
+      "duration": "3-10天",
+      "risk": "medium"
+    }
+  ],
+  "sector_impact": {
+    "sectors": [
+      {
+        "sector": "AI应用",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "算力",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "传媒游戏",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "机器人",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "半导体",
+        "score": 36.5,
+        "events": [
+          "半导体/国产替代"
+        ],
+        "stocks": [
+          "中微公司",
+          "中芯国际",
+          "北方华创",
+          "寒武纪",
+          "海光信息"
+        ],
+        "news": [
+          "三星新增3座泰勒先进晶圆厂",
+          "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+          "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
+        ]
+      },
+      {
+        "sector": "芯片设备",
+        "score": 36.5,
+        "events": [
+          "半导体/国产替代"
+        ],
+        "stocks": [
+          "中微公司",
+          "中芯国际",
+          "北方华创",
+          "寒武纪",
+          "海光信息"
+        ],
+        "news": [
+          "三星新增3座泰勒先进晶圆厂",
+          "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+          "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
+        ]
+      },
+      {
+        "sector": "先进封装",
+        "score": 36.5,
+        "events": [
+          "半导体/国产替代"
+        ],
+        "stocks": [
+          "中微公司",
+          "中芯国际",
+          "北方华创",
+          "寒武纪",
+          "海光信息"
+        ],
+        "news": [
+          "三星新增3座泰勒先进晶圆厂",
+          "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+          "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
+        ]
+      },
+      {
+        "sector": "信创",
+        "score": 36.5,
+        "events": [
+          "半导体/国产替代"
+        ],
+        "stocks": [
+          "中微公司",
+          "中芯国际",
+          "北方华创",
+          "寒武纪",
+          "海光信息"
+        ],
+        "news": [
+          "三星新增3座泰勒先进晶圆厂",
+          "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+          "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
+        ]
+      },
+      {
+        "sector": "证券",
+        "score": 10.8,
+        "events": [
+          "政策/流动性"
+        ],
+        "stocks": [
+          "东方财富",
+          "中信证券",
+          "中国平安",
+          "华泰证券",
+          "招商银行"
+        ],
+        "news": [
+          "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+        ]
+      },
+      {
+        "sector": "银行",
+        "score": 10.8,
+        "events": [
+          "政策/流动性"
+        ],
+        "stocks": [
+          "东方财富",
+          "中信证券",
+          "中国平安",
+          "华泰证券",
+          "招商银行"
+        ],
+        "news": [
+          "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+        ]
+      },
+      {
+        "sector": "保险",
+        "score": 10.8,
+        "events": [
+          "政策/流动性"
+        ],
+        "stocks": [
+          "东方财富",
+          "中信证券",
+          "中国平安",
+          "华泰证券",
+          "招商银行"
+        ],
+        "news": [
+          "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+        ]
+      },
+      {
+        "sector": "央企改革",
+        "score": 10.8,
+        "events": [
+          "政策/流动性"
+        ],
+        "stocks": [
+          "东方财富",
+          "中信证券",
+          "中国平安",
+          "华泰证券",
+          "招商银行"
+        ],
+        "news": [
+          "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+        ]
+      }
+    ],
+    "updated_at": "2026-12-18T06:44:58"
+  },
+  "recommendations": [
+    {
+      "stock": "科大讯飞",
+      "score": 100,
+      "action": "strong_buy",
+      "action_label": "强关注",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "AI应用",
+        "传媒游戏",
+        "机器人",
+        "算力"
+      ],
+      "events": [
+        "AI/算力"
+      ],
+      "reasons": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 40,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "新闻热度、题材宽度和人气股属性同时满足，适合只在量能确认后强关注。",
+      "rank": 1
+    },
+    {
+      "stock": "中科曙光",
+      "score": 100,
+      "action": "strong_buy",
+      "action_label": "强关注",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "AI应用",
+        "传媒游戏",
+        "机器人",
+        "算力"
+      ],
+      "events": [
+        "AI/算力"
+      ],
+      "reasons": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 40,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "新闻热度、题材宽度和人气股属性同时满足，适合只在量能确认后强关注。",
+      "rank": 2
+    },
+    {
+      "stock": "浪潮信息",
+      "score": 100,
+      "action": "strong_buy",
+      "action_label": "强关注",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "AI应用",
+        "传媒游戏",
+        "机器人",
+        "算力"
+      ],
+      "events": [
+        "AI/算力"
+      ],
+      "reasons": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 40,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "新闻热度、题材宽度和人气股属性同时满足，适合只在量能确认后强关注。",
+      "rank": 3
+    },
+    {
+      "stock": "金山办公",
+      "score": 100,
+      "action": "strong_buy",
+      "action_label": "强关注",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "AI应用",
+        "传媒游戏",
+        "机器人",
+        "算力"
+      ],
+      "events": [
+        "AI/算力"
+      ],
+      "reasons": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 40,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "新闻热度、题材宽度和人气股属性同时满足，适合只在量能确认后强关注。",
+      "rank": 4
+    },
+    {
+      "stock": "拓尔思",
+      "score": 100,
+      "action": "strong_buy",
+      "action_label": "强关注",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "AI应用",
+        "传媒游戏",
+        "机器人",
+        "算力"
+      ],
+      "events": [
+        "AI/算力"
+      ],
+      "reasons": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 40,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "新闻热度、题材宽度和人气股属性同时满足，适合只在量能确认后强关注。",
+      "rank": 5
+    },
+    {
+      "stock": "中芯国际",
+      "score": 84.1,
+      "action": "buy",
+      "action_label": "关注",
+      "position_pct": 8,
+      "entry": "回踩5日线或分时放量突破时小仓试探",
+      "stop_loss": "-5%",
+      "take_profit": "+8%至+12%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "信创",
+        "先进封装",
+        "半导体",
+        "芯片设备"
+      ],
+      "events": [
+        "半导体/国产替代"
+      ],
+      "reasons": [
+        "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+        "三星新增3座泰勒先进晶圆厂",
+        "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 30.2,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "事件分数达标但需要盘面确认，适合小仓观察而不是追高。",
+      "rank": 6
+    },
+    {
+      "stock": "北方华创",
+      "score": 84.1,
+      "action": "buy",
+      "action_label": "关注",
+      "position_pct": 8,
+      "entry": "回踩5日线或分时放量突破时小仓试探",
+      "stop_loss": "-5%",
+      "take_profit": "+8%至+12%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "信创",
+        "先进封装",
+        "半导体",
+        "芯片设备"
+      ],
+      "events": [
+        "半导体/国产替代"
+      ],
+      "reasons": [
+        "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+        "三星新增3座泰勒先进晶圆厂",
+        "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 30.2,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "事件分数达标但需要盘面确认，适合小仓观察而不是追高。",
+      "rank": 7
+    },
+    {
+      "stock": "中微公司",
+      "score": 84.1,
+      "action": "buy",
+      "action_label": "关注",
+      "position_pct": 8,
+      "entry": "回踩5日线或分时放量突破时小仓试探",
+      "stop_loss": "-5%",
+      "take_profit": "+8%至+12%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "信创",
+        "先进封装",
+        "半导体",
+        "芯片设备"
+      ],
+      "events": [
+        "半导体/国产替代"
+      ],
+      "reasons": [
+        "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+        "三星新增3座泰勒先进晶圆厂",
+        "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 30.2,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "事件分数达标但需要盘面确认，适合小仓观察而不是追高。",
+      "rank": 8
+    },
+    {
+      "stock": "寒武纪",
+      "score": 84.1,
+      "action": "buy",
+      "action_label": "关注",
+      "position_pct": 8,
+      "entry": "回踩5日线或分时放量突破时小仓试探",
+      "stop_loss": "-5%",
+      "take_profit": "+8%至+12%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "信创",
+        "先进封装",
+        "半导体",
+        "芯片设备"
+      ],
+      "events": [
+        "半导体/国产替代"
+      ],
+      "reasons": [
+        "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+        "三星新增3座泰勒先进晶圆厂",
+        "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 30.2,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "事件分数达标但需要盘面确认，适合小仓观察而不是追高。",
+      "rank": 9
+    },
+    {
+      "stock": "海光信息",
+      "score": 84.1,
+      "action": "buy",
+      "action_label": "关注",
+      "position_pct": 8,
+      "entry": "回踩5日线或分时放量突破时小仓试探",
+      "stop_loss": "-5%",
+      "take_profit": "+8%至+12%分批",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "信创",
+        "先进封装",
+        "半导体",
+        "芯片设备"
+      ],
+      "events": [
+        "半导体/国产替代"
+      ],
+      "reasons": [
+        "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+        "三星新增3座泰勒先进晶圆厂",
+        "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 30.2,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "事件分数达标但需要盘面确认，适合小仓观察而不是追高。",
+      "rank": 10
+    },
+    {
+      "stock": "东方财富",
+      "score": 36.8,
+      "action": "watch",
+      "action_label": "观察",
+      "position_pct": 0,
+      "entry": "等待板块持续性和成交量确认",
+      "stop_loss": "-",
+      "take_profit": "-",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "保险",
+        "央企改革",
+        "证券",
+        "银行"
+      ],
+      "events": [
+        "政策/流动性"
+      ],
+      "reasons": [
+        "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 8.9,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "有题材映射但强度不足，优先等板块持续性和成交量。",
+      "rank": 11
+    },
+    {
+      "stock": "中信证券",
+      "score": 36.8,
+      "action": "watch",
+      "action_label": "观察",
+      "position_pct": 0,
+      "entry": "等待板块持续性和成交量确认",
+      "stop_loss": "-",
+      "take_profit": "-",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "保险",
+        "央企改革",
+        "证券",
+        "银行"
+      ],
+      "events": [
+        "政策/流动性"
+      ],
+      "reasons": [
+        "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 8.9,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "有题材映射但强度不足，优先等板块持续性和成交量。",
+      "rank": 12
+    },
+    {
+      "stock": "华泰证券",
+      "score": 36.8,
+      "action": "watch",
+      "action_label": "观察",
+      "position_pct": 0,
+      "entry": "等待板块持续性和成交量确认",
+      "stop_loss": "-",
+      "take_profit": "-",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "保险",
+        "央企改革",
+        "证券",
+        "银行"
+      ],
+      "events": [
+        "政策/流动性"
+      ],
+      "reasons": [
+        "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 8.9,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "有题材映射但强度不足，优先等板块持续性和成交量。",
+      "rank": 13
+    },
+    {
+      "stock": "招商银行",
+      "score": 36.8,
+      "action": "watch",
+      "action_label": "观察",
+      "position_pct": 0,
+      "entry": "等待板块持续性和成交量确认",
+      "stop_loss": "-",
+      "take_profit": "-",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "保险",
+        "央企改革",
+        "证券",
+        "银行"
+      ],
+      "events": [
+        "政策/流动性"
+      ],
+      "reasons": [
+        "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 8.9,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "有题材映射但强度不足，优先等板块持续性和成交量。",
+      "rank": 14
+    },
+    {
+      "stock": "中国平安",
+      "score": 36.8,
+      "action": "watch",
+      "action_label": "观察",
+      "position_pct": 0,
+      "entry": "等待板块持续性和成交量确认",
+      "stop_loss": "-",
+      "take_profit": "-",
+      "time_stop": "3个交易日无放量确认则降级观察",
+      "sectors": [
+        "保险",
+        "央企改革",
+        "证券",
+        "银行"
+      ],
+      "events": [
+        "政策/流动性"
+      ],
+      "reasons": [
+        "沪深北交易所：加强逆周期调节 积极推动中长期资金入市"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "news_heat": 8.9,
+        "event_breadth": 12,
+        "stock_attention": 5,
+        "sector_flow": 0,
+        "risk_penalty": 0
+      },
+      "decision": "有题材映射但强度不足，优先等板块持续性和成交量。",
+      "rank": 15
+    }
+  ],
+  "candidate_pool": [
+    {
+      "rank": 1,
+      "code": "",
+      "name": "科大讯飞",
+      "score": 100,
+      "action": "focus",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "evidence": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "题材映射: AI应用、传媒游戏",
+        "事件类型: AI/算力"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "trend": 40,
+        "flow": 0,
+        "event": 12,
+        "sector": 5,
+        "risk": 0
+      }
+    },
+    {
+      "rank": 2,
+      "code": "",
+      "name": "中科曙光",
+      "score": 100,
+      "action": "focus",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "evidence": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "题材映射: AI应用、传媒游戏",
+        "事件类型: AI/算力"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "trend": 40,
+        "flow": 0,
+        "event": 12,
+        "sector": 5,
+        "risk": 0
+      }
+    },
+    {
+      "rank": 3,
+      "code": "",
+      "name": "浪潮信息",
+      "score": 100,
+      "action": "focus",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "evidence": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "题材映射: AI应用、传媒游戏",
+        "事件类型: AI/算力"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "trend": 40,
+        "flow": 0,
+        "event": 12,
+        "sector": 5,
+        "risk": 0
+      }
+    },
+    {
+      "rank": 4,
+      "code": "",
+      "name": "金山办公",
+      "score": 100,
+      "action": "focus",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "evidence": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "题材映射: AI应用、传媒游戏",
+        "事件类型: AI/算力"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "trend": 40,
+        "flow": 0,
+        "event": 12,
+        "sector": 5,
+        "risk": 0
+      }
+    },
+    {
+      "rank": 5,
+      "code": "",
+      "name": "拓尔思",
+      "score": 100,
+      "action": "focus",
+      "position_pct": 12,
+      "entry": "开盘后量能确认且高开不超过6%再考虑",
+      "stop_loss": "-6%",
+      "take_profit": "+12%至+18%分批",
+      "evidence": [
+        "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+        "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+        "题材映射: AI应用、传媒游戏",
+        "事件类型: AI/算力"
+      ],
+      "risk_flags": [],
+      "factors": {
+        "trend": 40,
+        "flow": 0,
+        "event": 12,
+        "sector": 5,
+        "risk": 0
+      }
+    }
+  ],
+  "alarm_schedule": [
+    {
+      "name": "盘前候选检查",
+      "trigger_time": "09:20",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "task": "刷新新闻、板块和候选池，筛选盘前最值得观察的 3-5 只股票。",
+      "enabled": true
+    },
+    {
+      "name": "盘中热点扫描",
+      "trigger_time": "10:30",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "task": "检查突发利好、板块扩散和候选池变化。",
+      "enabled": true
+    },
+    {
+      "name": "午后风险复核",
+      "trigger_time": "13:10",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "task": "复核上午信号是否被资金确认，剔除高风险候选。",
+      "enabled": true
+    },
+    {
+      "name": "收盘后复盘",
+      "trigger_time": "15:05",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "task": "保存当日信号、候选池和风险状态，供下一交易日使用。",
+      "enabled": true
+    }
+  ],
+  "skills_applied": [
+    "a-stock-data",
+    "AstraTrade: stock-ranker",
+    "AstraTrade: astra-trade-schema",
+    "AstraTrade: astra-trade-alarm"
+  ],
+  "market_data": {
+    "timestamp": "2026-12-18T06:44:48.002579",
+    "market_open": false,
+    "sectors": [],
+    "gainers": [],
+    "northbound": {
+      "sh_net": -5.01,
+      "sz_net": -0.024,
+      "total_net": -5.03,
+      "sh_accum": 0,
+      "sz_accum": 0,
+      "total_accum": -5.03,
+      "status": "outflow",
+      "updated": "2026-12-18T06:44:51.842839"
+    },
+    "main_force": {
+      "inflow_sectors": [],
+      "outflow_sectors": [],
+      "top_flow": [],
+      "updated": "2026-12-18T06:44:52.776239"
+    }
+  },
+  "market_pulse": {
+    "market_open": false,
+    "northbound": {
+      "net": -5.03,
+      "status": "outflow"
+    },
+    "top_sectors": [],
+    "top_gainers": [],
+    "main_force_inflow": [],
+    "event_sectors": [
+      {
+        "sector": "AI应用",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "算力",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "传媒游戏",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "机器人",
+        "score": 73.9,
+        "events": [
+          "AI/算力"
+        ],
+        "stocks": [
+          "中科曙光",
+          "拓尔思",
+          "浪潮信息",
+          "科大讯飞",
+          "金山办公"
+        ],
+        "news": [
+          "Anthropic 内部正探讨 AI 聊天机器人是否应享有权利",
+          "摩根大通力争明年7月采用后量子加密技术，应对AI威胁",
+          "今夜全线拉升！“大空头”重大转向！AI交易再度活跃"
+        ]
+      },
+      {
+        "sector": "半导体",
+        "score": 36.5,
+        "events": [
+          "半导体/国产替代"
+        ],
+        "stocks": [
+          "中微公司",
+          "中芯国际",
+          "北方华创",
+          "寒武纪",
+          "海光信息"
+        ],
+        "news": [
+          "三星新增3座泰勒先进晶圆厂",
+          "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+          "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
+        ]
+      },
+      {
+        "sector": "芯片设备",
+        "score": 36.5,
+        "events": [
+          "半导体/国产替代"
+        ],
+        "stocks": [
+          "中微公司",
+          "中芯国际",
+          "北方华创",
+          "寒武纪",
+          "海光信息"
+        ],
+        "news": [
+          "三星新增3座泰勒先进晶圆厂",
+          "摩根大通和美国银行将为日本出资的纽约芯片工厂项目提供融资",
+          "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
+        ]
+      }
+    ],
+    "hot_keywords": [
+      {
+        "word": "AI",
+        "count": 6,
+        "score": 194.9
+      },
+      {
+        "word": "机器人",
+        "count": 3,
+        "score": 107.6
+      },
+      {
+        "word": "长期资金入市",
+        "count": 1,
+        "score": 43.1
+      },
+      {
+        "word": "半导体",
+        "count": 1,
+        "score": 42.3
+      },
+      {
+        "word": "晶圆",
+        "count": 1,
+        "score": 36.3
+      },
+      {
+        "word": "芯片",
+        "count": 1,
+        "score": 36.1
+      },
+      {
+        "word": "存储",
+        "count": 1,
+        "score": 31.1
+      },
+      {
+        "word": "算力",
+        "count": 1,
+        "score": 30.3
+      }
+    ]
+  },
+  "automation": {
+    "runtime": "GitHub Actions",
+    "hosting": "GitHub Pages",
+    "computer_required": false,
+    "schedule": "A股交易日 09:20-15:05，北京时间",
+    "target_interval": "1分钟",
+    "note": "GitHub 定时任务由云端触发，可能有分钟级延迟；非交易时段不会覆盖最近有效看板。"
+  },
+  "status": "running"
+}
